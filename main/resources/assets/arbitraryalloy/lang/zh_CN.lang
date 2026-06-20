@@ -1,0 +1,31 @@
+# 任意合金 - Chinese Localization
+
+# Creative Tabs
+itemGroup.metallurgy=任意合金
+
+# Ores
+tile.metallurgy.ore_copper.name=铜矿石
+tile.metallurgy.ore_tin.name=锡矿石
+tile.metallurgy.ore_zinc.name=锌矿石
+tile.metallurgy.ore_lead.name=铅矿石
+tile.metallurgy.ore_nickel.name=镍矿石
+tile.metallurgy.ore_silver.name=银矿石
+tile.metallurgy.ore_aluminum.name=铝矿石
+tile.metallurgy.ore_manganese.name=锰矿石
+tile.metallurgy.ore_chromium.name=铬矿石
+tile.metallurgy.ore_titanium.name=钛矿石
+tile.metallurgy.ore_tungsten.name=钨矿石
+tile.metallurgy.ore_platinum.name=铂矿石
+
+# Metal Ingot
+item.metallurgy.metal_ingot.name=金属锭
+
+# Tooltips
+metallurgy.tooltip.composition=成分:
+
+# Alloy Tools
+item.metallurgy.alloy_sword.name=合金剑
+item.metallurgy.alloy_pickaxe.name=合金镐
+item.metallurgy.alloy_axe.name=合金斧
+item.metallurgy.alloy_shovel.name=合金锹
+item.metallurgy.alloy_hoe.name=合金锄

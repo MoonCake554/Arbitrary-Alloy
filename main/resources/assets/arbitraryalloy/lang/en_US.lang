@@ -1,0 +1,24 @@
+# Arbitrary Alloy - English Localization
+
+itemGroup.metallurgy=Arbitrary Alloy
+
+tile.metallurgy.ore_copper.name=Copper Ore
+tile.metallurgy.ore_tin.name=Tin Ore
+tile.metallurgy.ore_zinc.name=Zinc Ore
+tile.metallurgy.ore_lead.name=Lead Ore
+tile.metallurgy.ore_nickel.name=Nickel Ore
+tile.metallurgy.ore_silver.name=Silver Ore
+tile.metallurgy.ore_aluminum.name=Aluminum Ore
+tile.metallurgy.ore_manganese.name=Manganese Ore
+tile.metallurgy.ore_chromium.name=Chromium Ore
+tile.metallurgy.ore_titanium.name=Titanium Ore
+tile.metallurgy.ore_tungsten.name=Tungsten Ore
+tile.metallurgy.ore_platinum.name=Platinum Ore
+
+item.metallurgy.metal_ingot.name=Metal Ingot
+
+item.metallurgy.alloy_sword.name=Alloy Sword
+item.metallurgy.alloy_pickaxe.name=Alloy Pickaxe
+item.metallurgy.alloy_axe.name=Alloy Axe
+item.metallurgy.alloy_shovel.name=Alloy Shovel
+item.metallurgy.alloy_hoe.name=Alloy Hoe

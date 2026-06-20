@@ -1,0 +1,14 @@
+[{
+  "modid": "arbitraryalloy",
+  "name": "Arbitrary Alloy",
+  "description": "Replace iron/gold with realistic alloy metallurgy: mine real-world metals, smelt with carbon, blend compositions, craft composition-based tools, and watch them corrode over time.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["MoonCake"],
+  "credits": "任意合金 - Make any alloy you can imagine",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}]
